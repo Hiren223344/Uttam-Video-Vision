@@ -1,0 +1,34 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "uttam-video-vision",
+  "description": "Give Claude the ability to watch and understand videos",
+  "version": "1.3.1",
+  "owner": {
+    "name": "Hiren",
+    "url": "https://github.com/Hiren223344"
+  },
+  "plugins": [
+    {
+      "name": "uttam-video-vision",
+      "description": "Give Claude the ability to watch and understand videos — extracts frames via ffmpeg and processes audio via Gemini API, local Whisper, or OpenAI API. Multimodal perception layer for Claude Code.",
+      "version": "1.3.1",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/Hiren223344/uttam-video-vision",
+      "author": {
+        "name": "Hiren",
+        "url": "https://github.com/Hiren223344"
+      },
+      "tags": [
+        "video",
+        "vision",
+        "multimodal",
+        "ffmpeg",
+        "whisper",
+        "gemini",
+        "perception"
+      ]
+    }
+  ]
+}
+

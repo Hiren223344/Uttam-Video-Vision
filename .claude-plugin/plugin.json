@@ -1,0 +1,16 @@
+{
+  "name": "uttam-video-vision",
+  "description": "Give Claude the ability to watch and understand videos — extracts frames and audio for full video perception",
+  "version": "1.2.0",
+  "author": {
+    "name": "Hiren",
+    "url": "https://github.com/Hiren223344"
+  },
+  "homepage": "https://github.com/Hiren223344/uttam-video-vision",
+  "repository": "https://github.com/Hiren223344/uttam-video-vision",
+  "license": "MIT",
+  "keywords": ["video", "vision", "multimodal", "ffmpeg", "whisper", "gemini", "perception"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
+

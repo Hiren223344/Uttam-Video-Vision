@@ -1,0 +1,7 @@
+{
+  "uttam-video-vision": {
+    "command": "npx",
+    "args": ["-y", "uttam-video-vision@latest"]
+  }
+}
+
